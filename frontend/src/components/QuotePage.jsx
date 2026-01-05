@@ -74,7 +74,7 @@ export const QuotePage = () => {
             Solicitar Cotización
           </h1>
           <p className="text-lg text-slate-600">
-            Cuéntanos sobre tu proyecto y te contactaremos con una propuesta personalizada
+            Cuéntanos sobre los procesos empresariales que necesitas auditar y te contactaremos con una propuesta personalizada
           </p>
         </div>
 
