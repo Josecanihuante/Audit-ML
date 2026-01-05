@@ -88,8 +88,8 @@ export const LandingPage = () => {
                   Automatización de Procesos
                 </h3>
                 <p className="text-slate-600">
-                  Desarrollamos software personalizado para automatizar los procesos 
-                  auditados y mejorar tu eficiencia operativa.
+                  Desarrollamos software a medida para automatizar los procesos 
+                  que auditamos en tu empresa y mejorar tu eficiencia operativa.
                 </p>
               </CardContent>
             </Card>
