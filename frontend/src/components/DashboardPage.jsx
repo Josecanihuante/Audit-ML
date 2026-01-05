@@ -102,7 +102,7 @@ export const DashboardPage = ({ user }) => {
           <h1 className="heading text-4xl font-bold text-slate-800 mb-2">
             Bienvenido, {user.name}
           </h1>
-          <p className="text-slate-600">Gestiona tus auditorías y análisis predictivos</p>
+          <p className="text-slate-600">Gestiona las auditorías de tus procesos empresariales y análisis predictivos</p>
         </div>
 
         {/* Stats */}
