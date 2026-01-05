@@ -58,7 +58,7 @@ export const LandingPage = () => {
                   Análisis Predictivo de Riesgos
                 </h3>
                 <p className="text-slate-600">
-                  Identifica riesgos potenciales antes de que se conviertan en problemas 
+                  Identificamos riesgos potenciales en tus procesos empresariales antes de que se conviertan en problemas 
                   usando algoritmos avanzados de machine learning.
                 </p>
               </CardContent>
