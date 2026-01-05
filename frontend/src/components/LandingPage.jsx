@@ -131,10 +131,10 @@ export const LandingPage = () => {
       <section className="py-20 px-4 bg-gradient-to-r from-blue-700 via-blue-600 to-cyan-600">
         <div className="max-w-4xl mx-auto text-center text-white">
           <h2 className="heading text-4xl sm:text-5xl font-bold mb-6">
-            ¿Listo para Transformar tu Auditoría?
+            ¿Listo para Auditar tus Procesos?
           </h2>
           <p className="text-xl text-blue-100 mb-8">
-            Solicita una cotización personalizada y descubre cómo podemos optimizar tus procesos
+            Solicita una cotización personalizada y descubre cómo podemos auditar y automatizar tus procesos empresariales
           </p>
           <Link to="/quote" data-testid="cta-quote-button">
             <Button size="lg" className="bg-white text-blue-700 hover:bg-blue-50 font-semibold px-8 py-6 text-lg">
