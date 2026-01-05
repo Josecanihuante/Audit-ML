@@ -45,7 +45,7 @@ export const LoginPage = ({ onLogin }) => {
             Iniciar Sesión
           </CardTitle>
           <CardDescription className="text-base">
-            Accede a tu panel de auditorías
+            Accede a tu panel de gestión de auditorías
           </CardDescription>
         </CardHeader>
         <CardContent>
