@@ -82,7 +82,7 @@ export const QuotePage = () => {
           <CardHeader>
             <CardTitle className="heading text-2xl">Información del Proyecto</CardTitle>
             <CardDescription>
-              Completa el formulario con los detalles de tu necesidad de auditoría
+              Completa el formulario con los detalles de los procesos que deseas auditar
             </CardDescription>
           </CardHeader>
           <CardContent>
