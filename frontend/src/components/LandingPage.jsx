@@ -152,7 +152,7 @@ export const LandingPage = () => {
             <span className="heading text-2xl font-bold text-white">AuditPro ML</span>
           </div>
           <p className="mb-4">
-            Soluciones de auditoría empresarial con machine learning
+            Auditoría empresarial con machine learning y desarrollo de software para automatización de procesos
           </p>
           <p className="text-sm text-slate-400">
             © 2025 AuditPro ML. Todos los derechos reservados.
