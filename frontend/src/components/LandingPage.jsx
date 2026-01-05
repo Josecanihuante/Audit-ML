@@ -17,8 +17,8 @@ export const LandingPage = () => {
               <span className="text-cyan-200">con Machine Learning</span>
             </h1>
             <p className="text-lg sm:text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
-              Optimiza tus procesos de auditoría con análisis predictivo de riesgos 
-              y detección de tendencias impulsado por IA. Automatiza y transforma tu negocio.
+              Auditamos tus procesos empresariales con análisis predictivo de riesgos 
+              y detección de tendencias impulsado por IA. Luego desarrollamos software para automatizar esos procesos.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/register" data-testid="hero-register-button">
