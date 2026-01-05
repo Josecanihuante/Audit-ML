@@ -179,6 +179,10 @@ def analyze_with_ml(sector: str, data_points: List[float]) -> dict:
         "recommendations": recommendations
     }
 
+@api_router.get("/")
+async def root():
+    return {"message": "AuditPro ML API", "status": "online"}
+
 @api_router.post("/auth/register")
 async def register(user_data: UserRegister):
     existing = await db.users.find_one({"email": user_data.email})
