@@ -47,7 +47,7 @@ export const RegisterPage = ({ onLogin }) => {
             Crear Cuenta
           </CardTitle>
           <CardDescription className="text-base">
-            Comienza a optimizar tus auditorías hoy
+            Comienza a auditar tus procesos empresariales hoy
           </CardDescription>
         </CardHeader>
         <CardContent>
