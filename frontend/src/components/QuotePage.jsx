@@ -55,7 +55,7 @@ export const QuotePage = () => {
               ¡Solicitud Enviada!
             </h2>
             <p className="text-slate-600 mb-6">
-              Nos pondremos en contacto contigo pronto para discutir tu proyecto.
+              Nos pondremos en contacto contigo pronto para discutir la auditoría de tus procesos.
             </p>
             <Button onClick={() => navigate('/')} className="btn-primary">
               Volver al Inicio
