@@ -73,8 +73,8 @@ export const LandingPage = () => {
                   Análisis de Tendencias
                 </h3>
                 <p className="text-slate-600">
-                  Detecta patrones y tendencias en tus procesos operativos para 
-                  tomar decisiones informadas basadas en datos.
+                  Detectamos patrones y tendencias en tus procesos operativos para 
+                  que tomes decisiones informadas basadas en datos concretos.
                 </p>
               </CardContent>
             </Card>
